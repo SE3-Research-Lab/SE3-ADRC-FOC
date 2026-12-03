@@ -111,5 +111,12 @@ Iq_limit = q_axis_current_limit_amps;            % name used by the Simulink mod
 commanded_motor_steps = 200;
 theta_ref = commanded_motor_steps * 1.8 * pi / 180;          % name used by the Simulink model
 
+%% Halt flag release (ctrl_halt)
+% The FPGA controller starts halted (ctrl_halt = 1): PWM pins low, vd/vq
+% forced to 0, ADRC states held at 0. The encoder keeps counting. Linux
+% releases it by writing 0 to the ctrl_halt register. In simulation a Step
+% block does the same thing at this time.
+controller_release_time_seconds = 0.001;
+
 %% Turn the tuning choices into ADRC coefficients
 design_adrc_gains;
