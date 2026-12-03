@@ -2,7 +2,7 @@
 % This turns the "Stepper Motor FOC Controller" subsystem of
 % FPGA_Compatible_FirstOrderADRC into VHDL and packages it as a Vivado IP
 % core with an AXI4-Lite register interface. You then add the IP core to
-raw_32_bit_pattern = mod(double(raw_value), 2^32);
+%raw_32_bit_pattern = mod(double(raw_value), 2^32);
 % the KR260 block design in vivado_project/ and connect it to the Zynq.
 %
 % What you get (inside hdl_project_folder below):
