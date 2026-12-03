@@ -1,0 +1,10 @@
+open_system('FPGA_Compatible_FirstOrderADRC');
+open_system('gm_FPGA_Compatible_FirstOrderADRC');
+cs.HiliteType = 'user1';
+cs.ForegroundColor = 'black';
+cs.BackgroundColor = 'cyan';
+set_param(0, 'HiliteAncestorsData', cs);
+hilite_system('gm_FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder/Divide', 'user1');
+annotate_port('gm_FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder/Divide', 0, 1, 'Blocks delay absorption: 1 cycles');
+hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder/Divide', 'user1');
+annotate_port('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder/Divide', 0, 1, 'Blocks delay absorption: 1 cycles');

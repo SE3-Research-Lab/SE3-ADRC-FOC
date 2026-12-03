@@ -1,0 +1,286 @@
+{
+  "CodeGenStatus": [],
+  "GenFileList": [
+    "ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller_pkg.vhd",
+    "ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller_tc.vhd",
+    "ADRCStepperMotor_ip_src_Divide.vhd",
+    "ADRCStepperMotor_ip_src_Encoder_Decoder.vhd",
+    "ADRCStepperMotor_ip_src_Inverse_Park_Transform1.vhd",
+    "ADRCStepperMotor_ip_src_Park_Transform1.vhd",
+    "ADRCStepperMotor_ip_src_Phase_A_PWM_Generator.vhd",
+    "ADRCStepperMotor_ip_src_Phase_B_PWM_Generator.vhd",
+    "ADRCStepperMotor_ip_src_Position.vhd",
+    "ADRCStepperMotor_ip_src_adc_phase_a_decoder.vhd",
+    "ADRCStepperMotor_ip_src_adc_phase_b_decoder.vhd",
+    "ADRCStepperMotor_ip_src_MFP_ARDC_1st.vhd",
+    "ADRCStepperMotor_ip_src_Vd_PWM_Generator.vhd",
+    "ADRCStepperMotor_ip_src_Convert_PWM_to_Voltage.vhd",
+    "ADRCStepperMotor_ip_src_MFP_ARDC_1st2.vhd",
+    "ADRCStepperMotor_ip_src_MFP_ARDC_1st3.vhd",
+    "ADRCStepperMotor_ip_src_current_error.vhd",
+    "ADRCStepperMotor_ip_src_Vq_PWM_Generator.vhd",
+    "ADRCStepperMotor_ip_src_Convert_PWM_to_Voltage1.vhd",
+    "ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller.vhd"
+  ],
+  "Latency": 0,
+  "ModelGenStatus": {
+    "Version": {
+      "Name": "HDL Coder",
+      "Version": "26.1",
+      "Release": "(R2026a)",
+      "Date": "20-Nov-2025"
+    },
+    "ModelStructuralChecksum": {
+      "Value": [
+        1298342974,
+        1153087595,
+        254306856,
+        630368712
+      ],
+      "MarkedUnique": false
+    },
+    "CLI": "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\nAll HDL code generation parameters\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n\nAXIStreamingTransformFeatureControl                     : 'off'\nAcquireDesignDelaysForEMLOptimizations                  : 'off'\nAdaptivePipelining                                      : 'off'\nAddInputRegister                                        : 'on'\nAddOutputRegister                                       : 'on'\nAddPipelineRegisters                                    : 'off'\nAddRatePort                                             : 'off'\nAddSVGlobalImportStmt                                   : 'off'\nAdderSharingMinimumBitwidth                             : 0\nAllowDelayDistribution                                  : 'on'\nAlteraBackwardIncompatibleSinCosPipeline                : 'off'\nAlteraWorkflow                                          : 'off'\nAsyncResetPort                                          : 'off'\nAutoPlace                                               : 'on'\nAutoRoute                                               : 'on'\nBackannotation                                          : 'off'\nBalanceClockRateOutputPorts                             : 'off'\nBalanceDelays                                           : 'on'\nBalanceDelaysControlsFeedbackLoops                      : 'on'\nBalanceDelaysForTestpoints                              : 'on'\nBalanceDelaysForTunableParam                            : 'on'\nBlockGenerateLabel                                      : '_gen'\nBlocksWithNoCharacterizationFile                        : 'highlightCriticalPathEstimationOffendingBlocks'\nBooleanVectorDownTo                                     : 'on'\nBuildToProtectModel                                     : 'off'\nCPAnnotationFile                                        : ''\nCPGuidanceFile                                          : ''\nCRPDelayBalancingIterLimit                              : 20\nCRPWithoutFlattening                                    : 'on'\nCheckHDL                                                : 'off'\nClearHighlightingFile                                   : 'clearhighlighting'\nClockEdge                                               : 'Rising'\nClockEnableInputPort                                    : 'clk_enable'\nClockEnableOutputPort                                   : 'ce_out'\nClockHighTime                                           : 5\nClockInputPort                                          : 'clk'\nClockInputs                                             : 'Single'\nClockLowTime                                            : 5\nClockProcessPostfix                                     : '_process'\nClockRatePipelineOutputPorts                            : 'off'\nClockRatePipelining                                     : 'off'\nCoSimLibPostfix                                         : '_cosim'\nCoSimModelSetup                                         : 'CosimBlockAndDut'\nCodeGenerationOutput                                    : 'GenerateHDLCode'\nCoefficientMemory                                       : 'Registers'\nCoefficientSource                                       : 'Internal'\nCompactSwitch                                           : 'off'\nCompileStrategy                                         : 'CompileAll'\nComplexImagPostfix                                      : '_im'\nComplexMulElaboration                                   : 'MultiplyAddBlock'\nComplexRealPostfix                                      : '_re'\nConcatenateDelays                                       : 'on'\nConcatenateHDLModules                                   : 'off'\nConditionalizePipeline                                  : 'off'\nCriticalPathEstimation                                  : 'off'\nCriticalPathEstimationFile                              : 'criticalPathEstimated'\nCustomDotPath                                           : ''\nCustomFileFooterComment                                 : ''\nCustomFileHeaderComment                                 : ''\nDALUTPartition                                          : -1\nDARadix                                                 : 2\nDateComment                                             : 'on'\nDelayAbsorption                                         : 'on'\nDelayElaborationLimit                                   : 20\nDelaySizeThreshold                                      : 10000\nDeleteUnusedBlocks                                      : 'on'\nDeleteUnusedPorts                                       : 'on'\nDetectBlackBoxNameCollision                             : 'Warning'\nDistributedPipelining                                   : 'off'\nDistributedPipeliningBarriers                           : 'on'\nDistributedPipeliningBarriersFile                       : 'highlightDistributedPipeliningBarriers'\nDistributedPipeliningPrecision                          : -1\nDistributedPipeliningPriority                           : 'Numerical Integrity'\nDownToArrayIndexing                                     : 'off'\nDvMaxProcessTime                                        : 300\nEDAScriptGeneration                                     : 'on'\nEnableComments                                          : 'on'\nEnableFPGAWorkflow                                      : 'off'\nEnablePrefix                                            : 'enb'\nEnableTestpoints                                        : 'off'\nEntityConflictPostfix                                   : '_block'\nEnumEncodingScheme                                      : 'default'\nErrorCheckReport                                        : 'on'\nErrorMargin                                             : 4\nExtraEffortMargin                                       : 1\nFPGAWorkflowParameters                                  : []\nFPToleranceStrategy                                     : 'DEFAULT'\nFPToleranceValue                                        : 1e-07\nFamilyDevicePackageSpeed                                : {}\nFloatingPointTargetConfiguration                        : hdlcoder.FloatingPointTargetConfig\nFoldDelaysToConstant                                    : 'on'\nForceClock                                              : 'on'\nForceClockEnable                                        : 'on'\nForceReset                                              : 'on'\nFrameToSampleConversion                                 : 'off'\nFunctionallyEquivalentRetiming                          : 'on'\nGainMultipliers                                         : 'Multiplier'\nGatewayoutWithDTC                                       : 'off'\nGenDUTPortForTunableParam                               : 'on'\nGenerateAIEngineCode                                    : 'off'\nGenerateCoSimBlock                                      : 'off'\nGenerateCoSimModel                                      : 'None'\nGenerateCodeInfo                                        : 'off'\nGenerateFILBlock                                        : 'off'\nGenerateHDLCode                                         : 'on'\nGenerateHDLForPhysicalModels                            : 'off'\nGenerateHDLTestBench                                    : 'on'\nGenerateModel                                           : 'on'\nGenerateRTLLintReport                                   : 'off'\nGenerateRecordType                                      : 'off'\nGenerateSVDPITestBench                                  : 'None'\nGenerateTB                                              : 'off'\nGenerateTargetComps                                     : 'on'\nGenerateValidSignalInterface                            : 'off'\nGenerateValidationModel                                 : 'on'\nGeneratedModelName                                      : ''\nGeneratedModelNamePrefix                                : 'gm_'\nGuidedRetiming                                          : 'off'\nHDLCodeCoverage                                         : 'off'\nHDLCodingStandard                                       : 'None'\nHDLCodingStandardCustomizations                         : []\nHDLCompileFilePostfix                                   : '_compile.do'\nHDLCompileInit                                          : 'vlib %s\\n'\nHDLCompileTerm                                          : ''\nHDLCompileVHDLCmd                                       : 'vcom %s %s\\n'\nHDLCompileVerilogCmd                                    : 'vlog %s %s\\n'\nHDLDTO                                                  : 'off'\nHDLFloat2Fixed                                          : []\nHDLGenerateWebview                                      : 'off'\nHDLLintCmd                                              : ''\nHDLLintInit                                             : ''\nHDLLintTerm                                             : ''\nHDLLintTool                                             : 'None'\nHDLMapFilePostfix                                       : '_map.txt'\nHDLMapSeparator                                         : ''\nHDLOptLoopBudgetCheckRuntimeFeatureControl              : 'on'\nHDLSimCmd                                               : 'vsim -voptargs=+acc %s.%s\\n'\nHDLSimFilePostfix                                       : '_sim.do'\nHDLSimInit                                              : 'onbreak resume\\nonerror resume\\n'\nHDLSimProjectCmd                                        : 'project addfile %s\\n'\nHDLSimProjectFilePostfix                                : '_init.do'\nHDLSimProjectInit                                       : 'project new . %s work\\n'\nHDLSimProjectTerm                                       : 'project compileall\\n'\nHDLSimTerm                                              : 'run -all\\n'\nHDLSimViewWaveCmd                                       : 'add wave sim:%s\\n'\nHDLSubsystem                                            : 'FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller'\nHDLSynthCmd                                             : ''\nHDLSynthFilePostfix                                     : ''\nHDLSynthInit                                            : ''\nHDLSynthLibCmd                                          : ''\nHDLSynthLibSpec                                         : ''\nHDLSynthTerm                                            : ''\nHDLSynthTool                                            : 'None'\nHDLWFSmartbuild                                         : 'on'\nHardwarePipeliningCharacterizationFile                  : ''\nHardwarePipeliningParamWarning                          : 0\nHierarchicalDistPipelining                              : 'off'\nHighlightAncestors                                      : 'on'\nHighlightClockRatePipeliningDiagnostic                  : 'on'\nHighlightClockRatePipeliningFile                        : 'highlightClockRatePipelining'\nHighlightColor                                          : 'cyan'\nHighlightDelayAbsorptionDiagnostic                      : 'on'\nHighlightDelayAbsorptionDiagnosticFile                  : 'highlightDelayAbsorption'\nHighlightFeedbackLoops                                  : 'on'\nHighlightFeedbackLoopsFile                              : 'highlightFeedbackLoop'\nHighlightLUTPipeliningDiagnostic                        : 'on'\nHighlightLUTPipeliningDiagnosticFile                    : 'highlightLUTPipeliningDiagnostic'\nHighlightRemovedDeadBlocks                              : 'on'\nHoldInputDataBetweenSamples                             : 'on'\nHoldTime                                                : 2\nIOThreshold                                             : 5000\nIPCoreReport                                            : 'on'\nIPCores                                                 : \nIgnoreDataChecking                                      : 0\nIncrementalCodeGenForTopModel                           : 'on'\nInferControlPorts                                       : 'off'\nInitializeBlockRAM                                      : 'on'\nInitializeRealPort                                      : 'off'\nInitializeTestBenchInputs                               : 'off'\nInlineConfigurations                                    : 'on'\nInlineHDLCode                                           : 'off'\nInlineMATLABBlockCode                                   : 'off'\nInlineSubsystems                                        : 'on'\nInlineTBConstantIOData                                  : 'on'\nInputComplex                                            : 'off'\nInputDataInterval                                       : 0\nInputDataType                                           : []\nInputFIFOSize                                           : 10\nInputProcessingOrder                                    : 'RowMajor'\nInputType                                               : 'std_logic_vector'\nInstanceGenerateLabel                                   : '_gen'\nInstancePostfix                                         : ''\nInstancePrefix                                          : 'u_'\nInterBlkHorzScale                                       : 1.7\nInterBlkVertScale                                       : 1.2\nLUTMapToRAM                                             : 'on'\nLatencyConstraint                                       : 0\nLayoutStyle                                             : 'AutoArrange'\nLegacyGuidedRetiming                                    : 'off'\nLintTool                                                : 'No lint tool specified'\nLoopUnrolling                                           : 'off'\nML2PIR                                                  : 'off'\nMapPipelineDelaysToRAM                                  : 'on'\nMapVectorPortToStream                                   : 'off'\nMaskParameterAsGeneric                                  : 'off'\nMaxComputationLatency                                   : 1\nMaxOversampling                                         : Inf\nMaximumLatency                                          : Inf\nMergeDelaysOnFanouts                                    : 'on'\nMinDelaysRequiredAtLocalMultirateOutput                 : 1\nMinimizeClockEnables                                    : 'off'\nMinimizeGlobalResets                                    : 'off'\nMinimizeIntermediateSignals                             : 'off'\nModelName                                               : ''\nModulePrefix                                            : 'ADRCStepperMotor_ip_src_'\nMulticyclePathConstraints                               : 'on'\nMulticyclePathInfo                                      : 'off'\nMultifileTestBench                                      : 'off'\nMultiplierPartitioningThreshold                         : Inf\nMultiplierPromotionThreshold                            : 0\nMultiplierSharingMinimumBitwidth                        : 0\nMultiplyAddSharingMinimumBitwidth                       : 0\nNativeFloatingPoint                                     : 'on'\nNoResetInitScript                                       : 'noresetinitscript.tcl'\nNoResetInitializationMode                               : 'InsideModule'\nNumCriticalPathsEstimated                               : 1\nObfuscateGeneratedHDLCode                               : 'off'\nOptimBetweenMATLABAndSimulink                           : 'off'\nOptimizationData                                        : ''\nOptimizationReport                                      : 'on'\nOptimizeBusDelayBalancing                               : 'on'\nOptimizeConstants                                       : 'on'\nOptimizeFixedPointConstants                             : 'off'\nOptimizeHDLIP                                           : 'off'\nOptimizeMdlGen                                          : 'on'\nOptimizeTimingController                                : 'on'\nOutputFIFOSize                                          : 10\nOutputGenerateLabel                                     : 'outputgen'\nOutputType                                              : 'Same as input type'\nOversampling                                            : 1\nPackagePostfix                                          : '_pkg'\nPhysicalModelingHDLConfiguration                        : []\nPipelineDistributionPriority                            : 'Numerical Integrity'\nPipelinePostfix                                         : '_pipe'\nPreserveDesignDelays                                    : 'off'\nProductOfElementsStyle                                  : 'linear'\nProjectFolder                                           : '/tmp/adrc_hdl_prj'\nRAMArchitecture                                         : 'WithClockEnable'\nRAMMappingThreshold                                     : 256\nRAMStyleAttributeName                                   : ''\nRecommendations                                         : 'off'\nReduceMatchingDelays                                    : 'on'\nReferenceDesign                                         : ''\nReferenceDesignParameter                                : {}\nReferenceDesignPath                                     : ''\nRemoveRedundantCounters                                 : 'on'\nRemoveResetFrom                                         : 'None'\nReplaceUnitDelayWithIntegerDelay                        : 'on'\nRequirementComments                                     : 'on'\nReservedWordPostfix                                     : '_rsvd'\nResetAssertedLevel                                      : 'Active-high'\nResetInputPort                                          : 'reset'\nResetLength                                             : 2\nResetType                                               : 'Synchronous'\nResourceReport                                          : 'on'\nRetimingCP                                              : 'off'\nRetimingCPFile                                          : 'highlightRetimingCP'\nRetimingDetails                                         : 'on'\nReuseAccum                                              : 'off'\nReuseCommonOperations                                   : 'off'\nRoutingFudgeFactor                                      : 0.5\nRuntimeReport                                           : 'off'\nSLPABackEdgeFile                                        : 'staticLatLoopBackEdge'\nSLPAFile                                                : 'staticLatPathAnalysis'\nSLPAGMMapMATFile                                        : 'staticLatGMMap'\nSLPALoopsFile                                           : 'staticLatLoops'\nSafeZeroConcat                                          : 'on'\nSamplesPerCycle                                         : 1\nScalarizePorts                                          : 'DUTLevel'\nScalarizedPortIndexing                                  : 'Zero-based'\nScheduleZeroProtection                                  : 'on'\nSerialPartition                                         : -1\nSerializerRatioThreshold                                : 8192\nSetLUTPipeliningOffScriptFile                           : 'setLUTPipelineOffScript'\nShareAdders                                             : 'off'\nShareAtomicSubsystems                                   : 'on'\nShareCounterSerDes                                      : 'off'\nShareFloatingPointIPs                                   : 'on'\nShareMATLABBlocks                                       : 'on'\nShareMultipliers                                        : 'on'\nShareMultiplyAdds                                       : 'on'\nShowCodeGenPIR                                          : 'off'\nSignalNamesMangling                                     : 'off'\nSimIndexCheck                                           : 'off'\nSimulationLibPath                                       : ''\nSimulationTool                                          : 'Mentor Graphics ModelSim'\nSimulatorFlags                                          : ''\nSplitArchFilePostfix                                    : '_arch'\nSplitEntityArch                                         : 'off'\nSplitEntityFilePostfix                                  : '_entity'\nSplitMooreChartStateUpdate                              : 'on'\nStabilizeInputsForAperiodicRate                         : 'on'\nStaticLatencyPathAnalysis                               : 'off'\nStringTypeSupport                                       : 'off'\nSubsystemReuse                                          : 'Atomic only'\nSumOfElementsStyle                                      : 'linear'\nSynthesisAttributes                                     : {}\nSynthesisOffDirective                                   : ''\nSynthesisOnDirective                                    : ''\nSynthesisProjectAdditionalFiles                         : ''\nSynthesisTool                                           : 'Xilinx Vivado'\nSynthesisToolChipFamily                                 : 'Zynq UltraScale+'\nSynthesisToolDeviceName                                 : 'xck26-sfvc784-2LV-c'\nSynthesisToolPackageName                                : ''\nSynthesisToolSpeedValue                                 : ''\nSystemVerilogFileExtension                              : '.sv'\nTCCounterLimitCompOp                                    : '>='\nTapDelayNoElab                                          : 'on'\nTargetDirectory                                         : '/tmp/adrc_hdl_prj/hdlsrc'\nTargetFrequency                                         : 200\nTargetLanguage                                          : 'VHDL'\nTargetPlatform                                          : 'Generic Xilinx Platform'\nTargetSubdirectory                                      : 'Model'\nTestBenchClockEnableDelay                               : 1\nTestBenchCoeffStimulus                                  : []\nTestBenchDataPostfix                                    : '_data'\nTestBenchFracDelayStimulus                              : []\nTestBenchInitializeInputs                               : 'off'\nTestBenchName                                           : 'filter_tb'\nTestBenchPostfix                                        : '_tb'\nTestBenchRateStimulus                                   : []\nTestBenchReferencePostFix                               : '_ref'\nTestBenchStimulus                                       : []\nTestBenchStimulusSource                                 : 'TestbenchAroundDUT'\nTestBenchUserStimulus                                   : []\nTimescale                                               : '`timescale 1 ns / 1 ns'\nTimingControllerArch                                    : 'default'\nTimingControllerPostfix                                 : '_tc'\nTimingDatabaseDirectory                                 : ''\nToolName                                                : ''\nTraceability                                            : 'off'\nTraceabilityProcessing                                  : 'off'\nTraceabilityStyle                                       : 'Line Level'\nTransformDelaysWithControlLogic                         : 'on'\nTransformNonZeroInitValDelay                            : 'on'\nTreatBalanceDelaysOffAs                                 : 'Warning'\nTreatDelayBalancingFailureAs                            : 'Error'\nTreatIOThresholdAs                                      : 'None'\nTreatRatesAsHardwareRates                               : 'off'\nTreatRealsInGeneratedCodeAs                             : 'Error'\nTriggerAsClock                                          : 'off'\nTriggerAsClockWithoutSyncRegisters                      : 'on'\nTurnkeyWorkflow                                         : 'off'\nUniqueGlobalSchedulingCounters                          : 'on'\nUseAggregatesForConst                                   : 'off'\nUseArrangeSystem                                        : 'off'\nUseDotLayout                                            : 'off'\nUseFileIOInTestBench                                    : 'on'\nUseFloatingPoint                                        : 'on'\nUseMatrixTypesInEML                                     : 'on'\nUsePipelinedToolboxFunctions                            : 'on'\nUseRisingEdge                                           : 'off'\nUseSingleLibrary                                        : 'off'\nUseSynthesisEstimatesForDistributedPipelining           : 'off'\nUseVerilogTimescale                                     : 'on'\nUserComment                                             : ''\nVHDLArchitectureName                                    : 'rtl'\nVHDLFileExtension                                       : '.vhd'\nVHDLLibraryName                                         : 'work'\nValidationModelNameSuffix                               : '_vnl'\nVectorPrefix                                            : 'vector_of_'\nVerbosity                                               : 1\nVerilogFileExtension                                    : '.v'\nWorkflow                                                : 'IP Core Generation'\nXilinxSimulatorLibPath                                  : ''\nnfpDenormals                                            : 'DEFAULT'\nnfpLatency                                              : 'DEFAULT'\nsavepirtoscript                                         : 'off'\nsharedmulsign                                           : 'Signed'\nshareequalwl                                            : 'on'\nsschdlMatrixProductSumCustomLatency                     : -1\n\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\nNon default settings\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n\nClockRatePipelining                                     : 'off'\nGenerateValidationModel                                 : 'on'\nHDLSubsystem                                            : 'FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller'\nMapPipelineDelaysToRAM                                  : 'on'\nModulePrefix                                            : 'ADRCStepperMotor_ip_src_'\nMulticyclePathConstraints                               : 'on'\nProjectFolder                                           : '/tmp/adrc_hdl_prj'\nResetType                                               : 'Synchronous'\nScalarizePorts                                          : 'DUTLevel'\nSynthesisTool                                           : 'Xilinx Vivado'\nSynthesisToolChipFamily                                 : 'Zynq UltraScale+'\nSynthesisToolDeviceName                                 : 'xck26-sfvc784-2LV-c'\nTargetDirectory                                         : '/tmp/adrc_hdl_prj/hdlsrc'\nTargetFrequency                                         : 200\nTargetPlatform                                          : 'Generic Xilinx Platform'\nTreatIOThresholdAs                                      : 'None'\nWorkflow                                                : 'IP Core Generation'\n",
+    "ModelTopLevelHDLParams": [
+      "built-in/SubSystem",
+      "IPCoreName",
+      "ADRCStepperMotor_ip",
+      "IPCoreVendorName",
+      "SE3ResearchLab"
+    ],
+    "TopModelNonStructuralData": {
+      "SimulationMode": "normal",
+      "StartTime": "0.0",
+      "StopTime": "0.06",
+      "SolverType": "Fixed-step",
+      "Solver": "FixedStepDiscrete"
+    },
+    "DelayData": {
+      "m_sampleTime": 0,
+      "m_delays": 0,
+      "m_valid": true
+    },
+    "TopNetworkPortInfo": {
+      "inputPorts": [
+        {
+          "Name": "Position Target",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 0,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "adrc_gains",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 1,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "id_ref",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 2,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "adc_phase_a_input",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 3,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "adc_phase_b_input",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 4,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "enc_a_feedback",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 5,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "enc_b_feedback",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 6,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "adc_phase_a_offset",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 7,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "adc_phase_b_offset",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 8,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "preset_val",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 9,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "preset_en",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 10,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "elec_zero",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 11,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "angle_override",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 12,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "override_en",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 13,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "pos_freeze",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 14,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "measured_load",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 15,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        }
+      ],
+      "outputPorts": [
+        {
+          "Name": "va_out",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 0,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "vb_out",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 1,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "va_direction",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 2,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "vb_direction",
+          "Rate": 5E-9,
+          "Kind": "data",
+          "PortIndex": 3,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        }
+      ]
+    }
+  },
+  "PhaseCycles": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "ResourceSummary": {
+    "multipliers": 56,
+    "addersSubtractors": 440,
+    "registers": 1533,
+    "oneBitRegisters": 99427,
+    "rams": 0,
+    "multiplexers": 343,
+    "IOBits": 686,
+    "staticShiftOperators": 2,
+    "dynamicShiftOperators": 0
+  }
+}

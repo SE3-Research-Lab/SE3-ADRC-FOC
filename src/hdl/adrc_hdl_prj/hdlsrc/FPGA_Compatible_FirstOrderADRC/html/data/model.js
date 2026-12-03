@@ -1,0 +1,1 @@
+var modelInfo = {model:"Stepper Motor FOC Controller"};var modelHierarchy=[{model:"Stepper Motor FOC Controller",relativePath:"_internal.html",parent:"null"},];var AddCode = true;var rptComponent = "HDL";

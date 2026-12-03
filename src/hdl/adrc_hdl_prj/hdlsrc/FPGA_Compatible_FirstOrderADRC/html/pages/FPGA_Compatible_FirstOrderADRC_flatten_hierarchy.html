@@ -1,0 +1,534 @@
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="rtwreport.css" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>
+Hierarchy Flattening Report for FPGA_Compatible_FirstOrderADRC
+</title>
+
+</head>
+<body bgcolor="#ffffff" link="0033CC" vlink="#666666" onload="try {if (top) {if (top.rtwPageOnLoad) top.rtwPageOnLoad('rtwIdFlattenHierarchy'); else local_onload();}} catch(err) {};">
+<font SIZE="+2" COLOR="#000066">
+Hierarchy Flattening Report for FPGA_Compatible_FirstOrderADRC
+</font>
+<br /><br /><br /><script>
+<!--
+function hdlTableShrink(o,tagNameStr)
+{
+var temp = document.getElementsByName(tagNameStr);
+if (temp[0].style.display == "")
+{
+	temp[0].style.display = "none";
+	o.innerHTML = '<span style="font-family:monospace">[+]</span>';
+}
+else
+{
+	temp[0].style.display = "";
+	o.innerHTML = '<span style="font-family:monospace">[-]</span>';
+}
+}
+// -->
+</script>
+<script>
+<!--
+function hdlTableCollapseAll(o, numNtks, numComps)
+{
+	var id = "";
+	for (i = 1; i <= numNtks; i++)
+	{
+		for (j = 1; j <= numComps; j++)
+		{
+			id = "Multiply" + "_" + i + "_" + j;
+			var temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Adder" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Subtractor" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Register" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "RAM" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+			id = "Multiplexer" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "none";
+			}
+		}
+	}
+	var collapsibles = document.getElementsByName('collapsible');
+	for (i = 0; i < collapsibles.length; i++)
+	{
+		collapsibles[i].innerHTML = '<span style="font-family:monospace">[+]</span>';
+	}
+}
+// -->
+</script>
+<script>
+<!--
+function hdlTableExpandAll(o, numNtks, numComps)
+{
+	var id = "";
+	for (i = 1; i <= numNtks; i++)
+	{
+		for (j = 1; j <= numComps; j++)
+		{
+			id = "Multiply" + "_" + i + "_" + j;
+			var temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Adder" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Subtractor" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Register" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "RAM" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+			id = "Multiplexer" + "_" + i + "_" + j;
+			temp = document.getElementsByName(id);
+			if (temp != null && temp.length > 0)
+			{
+				temp[0].style.display = "";
+			}
+		}
+	}
+	var collapsibles = document.getElementsByName('collapsible');
+	for (i = 0; i < collapsibles.length; i++)
+	{
+		collapsibles[i].innerHTML = '<span style="font-family:monospace">[-]</span>';
+	}
+}
+// -->
+</script>
+<a name="List of subsystems:">
+<font size="+1" color="#000066">
+<b class="midprod">
+List of subsystems:
+</b>
+
+</font>
+
+</a>
+<br /><br /><b>
+<li>'FlattenHierarchy' turned 'on':</li>
+</b>
+<span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'onList')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span name="onList" id="onList" style="display: none;">
+<ul>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1210\')'})"  name="code2model" class="code2model">
+Count at 200MHz
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:985:993\')'})"  name="code2model" class="code2model">
+HDL Counter
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1038:993\')'})"  name="code2model" class="code2model">
+HDL Counter
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1039:993\')'})"  name="code2model" class="code2model">
+HDL Counter
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1043:993\')'})"  name="code2model" class="code2model">
+HDL Counter
+</a>
+
+</li>
+
+</ul>
+
+</span>
+<br /><br /><b>
+<li>'FlattenHierarchy' turned 'off':</li>
+</b>
+<span name="collapsible" id="collapsible" style="font-family:monospace" onclick="hdlTableShrink(this, 'offList')" onmouseover="this.style.cursor = 'pointer'">
+[+]
+</span>
+<span name="offList" id="offList" style="display: none;">
+<ul class="SystemdefinedCollapse" id="df3ff935-2445-477b-9178-00bcbed1e219" dataCollapse="off">
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:508\')'})"  name="code2model" class="code2model">
+MFP_ARDC_1st3
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:479\')'})"  name="code2model" class="code2model">
+MFP_ARDC_1st2
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:87\')'})"  name="code2model" class="code2model">
+current error
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:733\')'})"  name="code2model" class="code2model">
+adc_phase_b_decoder
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:725\')'})"  name="code2model" class="code2model">
+adc_phase_a_decoder
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1043\')'})"  name="code2model" class="code2model">
+Vq PWM Generator
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1039\')'})"  name="code2model" class="code2model">
+Vd PWM Generator
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:295\')'})"  name="code2model" class="code2model">
+Position 
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1038\')'})"  name="code2model" class="code2model">
+Phase B PWM Generator
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:985\')'})"  name="code2model" class="code2model">
+Phase A PWM Generator
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:301:76:718\')'})"  name="code2model" class="code2model">
+datatype no change
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:301:76:713\')'})"  name="code2model" class="code2model">
+datatype
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:301:76:667\')'})"  name="code2model" class="code2model">
+WrapUp
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:301:76:705\')'})"  name="code2model" class="code2model">
+Interpolation
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:301:76\')'})"  name="code2model" class="code2model">
+Sine-Cosine Lookup
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:301\')'})"  name="code2model" class="code2model">
+sinecos
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:195:812\')'})"  name="code2model" class="code2model">
+Switch_Axis
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:195:804\')'})"  name="code2model" class="code2model">
+Two inputs CRL
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:195:778\')'})"  name="code2model" class="code2model">
+Two Inputs
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:195:776\')'})"  name="code2model" class="code2model">
+Select
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:195\')'})"  name="code2model" class="code2model">
+Park Transform
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:7\')'})"  name="code2model" class="code2model">
+mcb
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570:4\')'})"  name="code2model" class="code2model">
+Variant
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:570\')'})"  name="code2model" class="code2model">
+Park Transform1
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:399\')'})"  name="code2model" class="code2model">
+MFP_ARDC_1st
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76:718\')'})"  name="code2model" class="code2model">
+datatype no change
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76:713\')'})"  name="code2model" class="code2model">
+datatype
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76:688\')'})"  name="code2model" class="code2model">
+If Action
+Subsystem1
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76:684\')'})"  name="code2model" class="code2model">
+If Action
+Subsystem
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76:667\')'})"  name="code2model" class="code2model">
+WrapUp
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76:705\')'})"  name="code2model" class="code2model">
+Interpolation
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273:76\')'})"  name="code2model" class="code2model">
+Sine-Cosine Lookup
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:273\')'})"  name="code2model" class="code2model">
+sinecos
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:223:1071\')'})"  name="code2model" class="code2model">
+Switch_Axis
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:223:1064\')'})"  name="code2model" class="code2model">
+Two inputs CRL
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:223:1038\')'})"  name="code2model" class="code2model">
+Two Inputs
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:223:1036\')'})"  name="code2model" class="code2model">
+Select
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:223\')'})"  name="code2model" class="code2model">
+Inverse Park Transform
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:7\')'})"  name="code2model" class="code2model">
+mcb
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571:4\')'})"  name="code2model" class="code2model">
+Variant
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:571\')'})"  name="code2model" class="code2model">
+Inverse Park Transform1
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:719\')'})"  name="code2model" class="code2model">
+Encoder Decoder
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1157\')'})"  name="code2model" class="code2model">
+Convert PWM to Voltage1
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:1119\')'})"  name="code2model" class="code2model">
+Convert PWM to Voltage
+</a>
+
+</li>
+<li>
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'coder.internal.code2model(\'FPGA_Compatible_FirstOrderADRC:655\')'})"  name="code2model" class="code2model">
+Stepper Motor FOC Controller
+</a>
+
+</li>
+
+</ul>
+<span class="SDCollapseControl" onclick="collapseSD(this, 'df3ff935-2445-477b-9178-00bcbed1e219')" onmouseover="this.style.cursor = 'pointer'">
+&#8743; Less
+</span>
+<br />
+</span>
+<br /><br /><a name="Flattening Status:">
+<font size="+1" color="#000066">
+<b class="midprod">
+Flattening Status:
+</b>
+
+</font>
+
+</a>
+<br /><br />'Hierarchical flattening' was successful.<br /><br /><a name="Validation Model">
+<font size="+1" color="#000066">
+<b class="midprod">
+Validation Model
+</b>
+
+</font>
+
+</a>
+<br /><br /><table width="100%" border="1">
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+Validation model to verify functional equivalence
+</td>
+<td align="left" valign="top" style="border-style: none">
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'open_system(\'/tmp/adrc_hdl_prj/hdlsrc/FPGA_Compatible_FirstOrderADRC/gm_FPGA_Compatible_FirstOrderADRC_vnl\')'})"  class="callMATLAB" name="callMATLAB">gm_FPGA_Compatible_FirstOrderADRC_vnl</a>
+</td>
+
+</tr>
+
+</table>
+<br /><a name="Generated Model">
+<font size="+1" color="#000066">
+<b class="midprod">
+Generated Model
+</b>
+
+</font>
+
+</a>
+<br /><br /><table width="100%" border="1">
+<tr style="background-color: #eeeeff">
+<td align="left" valign="top" style="border-style: none">
+Generated model after the transformation
+</td>
+<td align="left" valign="top" style="border-style: none">
+<a href="javascript: void(0)" onclick="postParentWindowMessage({message:'legacyMCall', expr:'open_system(\'/tmp/adrc_hdl_prj/hdlsrc/FPGA_Compatible_FirstOrderADRC/gm_FPGA_Compatible_FirstOrderADRC\')'})"  class="callMATLAB" name="callMATLAB">gm_FPGA_Compatible_FirstOrderADRC</a>
+</td>
+
+</tr>
+
+</table>
+<br />
+<script>function postParentWindowMessage(message) {window.parent.postMessage(message, "*");}
+document.addEventListener('click', function () {postParentWindowMessage({message: 'iframeClick'});});</script>
+</body>
+
+</html>

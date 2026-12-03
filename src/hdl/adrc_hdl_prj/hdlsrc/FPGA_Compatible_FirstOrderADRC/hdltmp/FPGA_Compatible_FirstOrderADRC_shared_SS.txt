@@ -1,0 +1,12 @@
+Count - 2
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Inverse Park Transform1/Variant/mcb/sinecos/Sine-Cosine Lookup/WrapUp/If Action
+Subsystem
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1/Variant/mcb/sinecos/Sine-Cosine Lookup/WrapUp/If Action
+Subsystem
+
+Count - 2
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Inverse Park Transform1/Variant/mcb/sinecos/Sine-Cosine Lookup/WrapUp/If Action
+Subsystem1
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1/Variant/mcb/sinecos/Sine-Cosine Lookup/WrapUp/If Action
+Subsystem1
+
