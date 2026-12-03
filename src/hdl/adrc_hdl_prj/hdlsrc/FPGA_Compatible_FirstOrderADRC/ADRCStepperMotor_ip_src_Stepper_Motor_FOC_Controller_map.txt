@@ -1,0 +1,20 @@
+ --> ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller_pkg
+Stepper_Motor_FOC_Controller_tc --> ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller_tc
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder/Divide --> ADRCStepperMotor_ip_src_Divide
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder --> ADRCStepperMotor_ip_src_Encoder_Decoder
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Inverse Park Transform1 --> ADRCStepperMotor_ip_src_Inverse_Park_Transform1
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1 --> ADRCStepperMotor_ip_src_Park_Transform1
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Phase A PWM Generator --> ADRCStepperMotor_ip_src_Phase_A_PWM_Generator
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Phase B PWM Generator --> ADRCStepperMotor_ip_src_Phase_B_PWM_Generator
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Position  --> ADRCStepperMotor_ip_src_Position
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/adc_phase_a_decoder --> ADRCStepperMotor_ip_src_adc_phase_a_decoder
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/adc_phase_b_decoder --> ADRCStepperMotor_ip_src_adc_phase_b_decoder
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/MFP_ARDC_1st --> ADRCStepperMotor_ip_src_MFP_ARDC_1st
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator --> ADRCStepperMotor_ip_src_Vd_PWM_Generator
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Convert PWM to Voltage --> ADRCStepperMotor_ip_src_Convert_PWM_to_Voltage
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/current error/MFP_ARDC_1st2 --> ADRCStepperMotor_ip_src_MFP_ARDC_1st2
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/current error/MFP_ARDC_1st3 --> ADRCStepperMotor_ip_src_MFP_ARDC_1st3
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/current error --> ADRCStepperMotor_ip_src_current_error
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator --> ADRCStepperMotor_ip_src_Vq_PWM_Generator
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Convert PWM to Voltage1 --> ADRCStepperMotor_ip_src_Convert_PWM_to_Voltage1
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller --> ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller

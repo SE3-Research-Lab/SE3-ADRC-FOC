@@ -2,6 +2,7 @@
 % This turns the "Stepper Motor FOC Controller" subsystem of
 % FPGA_Compatible_FirstOrderADRC into VHDL and packages it as a Vivado IP
 % core with an AXI4-Lite register interface. You then add the IP core to
+raw_32_bit_pattern = mod(double(raw_value), 2^32);
 % the KR260 block design in vivado_project/ and connect it to the Zynq.
 %
 % What you get (inside hdl_project_folder below):
@@ -37,7 +38,7 @@
 clear; clc;
 
 %% Settings for this run (Includes settings that are useful if you are not familiar with the Vivado workflow)
-vivado_executable = '/opt/Xilinx/Vivado/2024.1/bin/vivado';         % EDIT: Vivado path for the current computer 
+vivado_executable = '/usr/local/bin/vivado/2025.2/Vivado/bin/vivado'; % Vivado path for the current computer this is OS dependent
 hdl_project_folder = fullfile(tempdir, 'adrc_hdl_prj');             % short path: Vivado dislikes long ones for some reason
 also_create_vivado_project = false;                                 % true: also make a Vivado project with the IP core
 also_build_bitstream = false;                                       % true: also synthesize and build a bitstream (slow)
@@ -68,6 +69,7 @@ workflow_settings.RunTaskCreateProject = also_create_vivado_project || also_buil
 workflow_settings.RunTaskGenerateSoftwareInterface = false;
 workflow_settings.RunTaskBuildFPGABitstream = also_build_bitstream;
 workflow_settings.GenerateIPCoreReport = true;
+workflow_settings.AllowUnsupportedToolVersion = true;
 
 hdlcoder.runWorkflow(controller_subsystem, workflow_settings);
 
