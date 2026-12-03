@@ -21,18 +21,12 @@ hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park 
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1/Variant/mcb/Park Transform/Select/Two Inputs/Two inputs CRL/Data Type Duplicate1','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1/Variant/mcb/sinecos/Sine-Cosine Lookup/Data Type Duplicate','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1/Variant/mcb/sinecos/Sine-Cosine Lookup/Data Type Propagation','user1');
-hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator/Constant1','user1');
-hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator/Constant2','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator/HDL Counter','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator/Rate Transition','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator/Relational Operator','user1');
-hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vd PWM Generator/Switch','user1');
-hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator/Constant1','user1');
-hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator/Constant2','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator/HDL Counter','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator/Rate Transition','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator/Relational Operator','user1');
-hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Vq PWM Generator/Switch','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/loadcell_adc_converter','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/loadcell_adc_converter/Constant','user1');
 hilite_system('FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/loadcell_adc_converter/Data Type Conversion','user1');

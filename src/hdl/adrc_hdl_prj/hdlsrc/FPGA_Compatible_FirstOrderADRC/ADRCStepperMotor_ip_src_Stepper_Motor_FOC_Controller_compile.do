@@ -5,10 +5,12 @@ vcom  ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Controller_tc.vhd
 vcom  ADRCStepperMotor_ip_src_Divide.vhd
 vcom  ADRCStepperMotor_ip_src_Encoder_Decoder.vhd
 vcom  ADRCStepperMotor_ip_src_Inverse_Park_Transform1.vhd
+vcom  ADRCStepperMotor_ip_src_PWM_Output_Safety_Gate.vhd
 vcom  ADRCStepperMotor_ip_src_Park_Transform1.vhd
 vcom  ADRCStepperMotor_ip_src_Phase_A_PWM_Generator.vhd
 vcom  ADRCStepperMotor_ip_src_Phase_B_PWM_Generator.vhd
 vcom  ADRCStepperMotor_ip_src_Position.vhd
+vcom  ADRCStepperMotor_ip_src_Telemetry_Packer.vhd
 vcom  ADRCStepperMotor_ip_src_adc_phase_a_decoder.vhd
 vcom  ADRCStepperMotor_ip_src_adc_phase_b_decoder.vhd
 vcom  ADRCStepperMotor_ip_src_MFP_ARDC_1st.vhd

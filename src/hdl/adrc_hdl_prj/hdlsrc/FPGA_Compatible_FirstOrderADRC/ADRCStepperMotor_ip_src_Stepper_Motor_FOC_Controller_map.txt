@@ -3,10 +3,12 @@ Stepper_Motor_FOC_Controller_tc --> ADRCStepperMotor_ip_src_Stepper_Motor_FOC_Co
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder/Divide --> ADRCStepperMotor_ip_src_Divide
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Encoder Decoder --> ADRCStepperMotor_ip_src_Encoder_Decoder
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Inverse Park Transform1 --> ADRCStepperMotor_ip_src_Inverse_Park_Transform1
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/PWM Output Safety Gate --> ADRCStepperMotor_ip_src_PWM_Output_Safety_Gate
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Park Transform1 --> ADRCStepperMotor_ip_src_Park_Transform1
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Phase A PWM Generator --> ADRCStepperMotor_ip_src_Phase_A_PWM_Generator
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Phase B PWM Generator --> ADRCStepperMotor_ip_src_Phase_B_PWM_Generator
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Position  --> ADRCStepperMotor_ip_src_Position
+FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/Telemetry Packer --> ADRCStepperMotor_ip_src_Telemetry_Packer
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/adc_phase_a_decoder --> ADRCStepperMotor_ip_src_adc_phase_a_decoder
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/adc_phase_b_decoder --> ADRCStepperMotor_ip_src_adc_phase_b_decoder
 FPGA_Compatible_FirstOrderADRC/Stepper Motor FOC Controller/MFP_ARDC_1st --> ADRCStepperMotor_ip_src_MFP_ARDC_1st
