@@ -5,7 +5,7 @@
 % the KR260 block design in vivado_project/ and connect it to the Zynq.
 %
 % What you get (inside hdl_project_folder below):
-%   ipcore/StepperMo_ip_v1_0/          the IP core to add to Vivado
+%   ipcore/ADRCStepperMotor_ip_v1_1/   the IP core to add to Vivado
 %   ipcore/.../include/*_addr.h        C header with the register addresses
 %   ipcore/.../doc/*_report.html       IP core report (ports, registers)
 %   hdlsrc/FPGA_Compatible_FirstOrderADRC/
@@ -19,7 +19,18 @@
 %   1. Vivado must be installed. Set its path in vivado_executable below.
 %   2. Check the HDL settings are still right: the model's HDL Code
 %      Generation settings target the KR260 part xck26-sfvc784-2LV-c at
-%      200 MHz. See simulink/ADRC-model/docs/hdl_readiness_report.md.
+%      200 MHz.
+%   3. If you changed the hardware, raise the IP core version (it is saved
+%      in the model, on the controller subsystem):
+%          hdlset_param(controller_subsystem, 'IPCoreVersion', '1.2')
+%      Vivado's "Report IP Status" then flags the upgrade, and the IP
+%      core's timestamp register tells you which build is loaded.
+%
+% Settings saved in the model that this script relies on:
+%   AXI4RegisterReadback = on   Linux can read back every register it writes
+%   ctrl_halt register initial value = 1   the controller comes out of
+%                               reset halted (PWM pins low) until Linux
+%                               writes 0 to ctrl_halt
 %
 % It takes about 3 minutes (longer if you also build the bitstream).
 
@@ -62,4 +73,5 @@ hdlcoder.runWorkflow(controller_subsystem, workflow_settings);
 
 fprintf('\nIP core and reports are in %s\n', hdl_project_folder);
 fprintf('Check html/pages/*_delay_balancing.html: the output latency should be 0.\n');
+fprintf('(The PWM pins also pass through one flip-flop in "PWM Output Safety Gate": 5 ns, on purpose.)\n');
 fprintf('Run print_axi_register_values.m to get the register values for Linux.\n');
