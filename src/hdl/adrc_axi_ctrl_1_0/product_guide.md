@@ -29,7 +29,8 @@ Graduate research project, **SE3 Research Lab, Montana State University**.
 |---|---|
 | Principal Investigator | Dr. David Miller |
 | Project Advisor | Dr. Michael Edens |
-| Primary Contributors | Caleb Binfet, Timothy Currie |
+| Primary Contributors | Timothy Ellis |
+| Past Contributors | Caleb Binfet, Timothy (Drew) Currie |
 
 ### Goal
 
